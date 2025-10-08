@@ -18,7 +18,6 @@ void setup() {
 void loop() {
   if (inputComplete) {
     inputString.trim();
-
     // Convert input directly to integer degrees
     int degrees = inputString.toInt();
 
